@@ -7,6 +7,7 @@ Repository công khai này chứa chính sách quyền riêng tư của từng �
 | Nhật Nguyệt (Android) | https://kataro92.github.io/spacekat-privacy-policies/nhat-nguyet/ |
 | KKorea Hangul | https://kataro92.github.io/spacekat-privacy-policies/kkorea-hangul/ |
 | KStarForce | https://kataro92.github.io/spacekat-privacy-policies/kstarforce/ |
+| Vietnam Driving Test Sim (Android) | https://kataro92.github.io/spacekat-privacy-policies/vietnam-driving-test-sim/ |
 | Bàn đọc Kinh Dịch và Tử Vi (web) | https://kataro92.github.io/spacekat-privacy-policies/boi/ |
 
 Trang danh mục: https://kataro92.github.io/spacekat-privacy-policies/
